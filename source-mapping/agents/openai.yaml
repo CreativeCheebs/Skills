@@ -1,0 +1,4 @@
+interface:
+  display_name: "Source Mapping"
+  short_description: "Generate and inspect Source 1 VMF and BSP maps"
+  default_prompt: "Use $source-mapping to create and compile a new sandbox map in this workspace."
